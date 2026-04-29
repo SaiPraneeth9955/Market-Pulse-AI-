@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101831" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="%234f8cff"/><stop offset="1" stop-color="%237e5cff"/></linearGradient></defs><rect rx="14" width="64" height="64" fill="url(%23g)"/><text x="50%" y="55%" text-anchor="middle" font-size="26" font-family="Arial" fill="white">MP</text></svg>' />
+  <title>MarketPulse AI - Competitive Trend Intelligence</title>
+  <link rel="stylesheet" href="/ui/styles.css" />
+</head>
+<body>
+  <a href="#snapshotsPanel" class="sr-only">Skip to snapshots</a>
+
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="container">
+        <div class="brand">
+          <div class="logo">MP</div>
+          <div class="brand-text">
+            <div class="brand-name">MarketPulse AI</div>
+            <div class="brand-subtitle">Competitive Trend Intelligence Engine</div>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <div class="status-group" aria-label="System status">
+            <div class="status-chip" id="apiStatusChip">
+              <span class="status-dot status-dot--offline" aria-hidden="true"></span>
+              <span id="apiStatusText">LIVE</span>
+            </div>
+            <div class="status-chip status-chip--active hidden" id="pipelineStatusChip">
+              <span class="status-dot status-dot--active" aria-hidden="true"></span>
+              <span>ACTIVE</span>
+            </div>
+          </div>
+          <button class="btn btn-secondary btn-compact" onclick="toggleTheme()" aria-label="Toggle dark and light theme">Toggle Theme</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard container" aria-live="polite">
+      <div id="errorBanner" class="error-banner hidden" role="alert">
+        <span class="error-icon" aria-hidden="true">!</span>
+        <span id="errorBannerText">Something went wrong</span>
+      </div>
+
+      <!-- KPI row -->
+      <section class="kpi-row" aria-label="Key performance indicators">
+        <article class="kpi-card">
+          <div class="kpi-label">Current Price</div>
+          <div class="kpi-value" id="kpiCurrentPrice">-</div>
+          <div class="kpi-sub">From latest snapshot</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-label">Price Change</div>
+          <div class="kpi-value kpi-value--delta" id="kpiPriceChangePct">-</div>
+          <div class="kpi-sub" id="kpiDeltaSub">Δ vs timeline start</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-label">Trend Direction</div>
+          <div class="trend-dir" id="kpiTrendDirection">
+            <span class="trend-arrow" id="trendArrow" aria-hidden="true">—</span>
+            <span class="trend-text" id="trendText">—</span>
+          </div>
+          <div class="kpi-sub" id="trendSub">Increasing / Decreasing / Stable</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-label">Timeline Points</div>
+          <div class="kpi-value" id="kpiTimelinePoints">0</div>
+          <div class="kpi-sub" id="confidenceSub">Confidence auto-calculated</div>
+        </article>
+      </section>
+
+      <section class="dashboard-grid" aria-label="Market Intelligence Dashboard">
+        <!-- LEFT PANEL -->
+        <aside class="panel panel--left" aria-label="Analysis input">
+          <div class="panel-head">
+            <h2 class="panel-title">Market Query</h2>
+            <div class="panel-subtitle">Track competitor price & feature churn</div>
+          </div>
+
+          <div class="searchbar" role="group" aria-label="Product URL input">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <input
+              class="search-input"
+              id="urlInput"
+              placeholder="https://example.com/product-page"
+              autocomplete="url"
+              inputmode="url"
+              aria-describedby="urlHelp"
+            />
+          </div>
+
+          <div class="recent-row">
+            <label for="recentSelect" class="recent-label">Recent URLs</label>
+            <select id="recentSelect" class="recent-select">
+              <option value="">Select…</option>
+            </select>
+          </div>
+
+          <div class="actions-row">
+            <button class="btn btn-primary" id="runAnalysisBtn" onclick="runAnalyze()" aria-label="Run analysis pipeline">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              Run Analysis
+            </button>
+          </div>
+
+          <div class="microcopy" id="urlHelp">
+            Repeat runs for the same URL to build timeline history (snapshots + trend signals).
+          </div>
+        </aside>
+
+        <!-- CENTER PANEL -->
+        <section class="panel panel--center" aria-label="Price trend visualization">
+          <div class="panel-head">
+            <h2 class="panel-title">Price Trend</h2>
+            <div class="panel-subtitle">
+              Range & movement over your historical snapshots
+            </div>
+          </div>
+
+          <div class="chart-meta-row">
+            <div class="meta-chip" id="chartRange">Range: -</div>
+            <div class="meta-chip" id="chartPoints">Points: 0</div>
+          </div>
+
+          <div class="chart-topline">
+            <div class="chart-top-metadata">
+              <div class="meta-line">Last Updated: <span id="lastUpdatedText">-</span></div>
+              <div class="meta-line">Data Source: <span id="dataSourceText">Firecrawl → Snapshot Store → FAISS → LLM</span></div>
+            </div>
+          </div>
+
+          <div class="chart-wrap" id="chartPanelWrap">
+            <svg id="trendChart" viewBox="0 0 800 230" preserveAspectRatio="none" role="img" aria-label="Historical price trend chart">
+              <defs>
+                <linearGradient id="lineGradient" x1="0" x2="1" y1="0" y2="0">
+                  <stop offset="0%" stop-color="#29d38c"></stop>
+                  <stop offset="100%" stop-color="#4f8cff"></stop>
+                </linearGradient>
+              </defs>
+              <g id="gridLines"></g>
+              <g id="axisLabels"></g>
+              <path id="areaPath" class="area" d=""></path>
+              <path id="linePath" class="line" d=""></path>
+              <path id="maLinePath" class="ma-line" d=""></path>
+              <g id="dots"></g>
+            </svg>
+          </div>
+        </section>
+
+        <!-- RIGHT PANEL -->
+        <section class="panel panel--right" aria-label="AI insights panel">
+          <div class="panel-head">
+            <h2 class="panel-title">Market Intelligence</h2>
+            <div class="panel-subtitle">AI insights grounded in your snapshot history</div>
+          </div>
+
+          <div class="insights-block">
+            <div class="insights-section">
+              <div class="insights-title-row">
+                <h3 class="insights-title">Summary</h3>
+                <span class="pill" id="confidencePill">Confidence: -</span>
+              </div>
+              <div class="prose" id="insightsSummary">Run an analysis to see insights.</div>
+            </div>
+
+            <div class="insights-section">
+              <h3 class="insights-title">Recommendations</h3>
+              <div class="prose" id="recommendationsText">-</div>
+            </div>
+
+            <div class="insights-section">
+              <h3 class="insights-title">Alerts</h3>
+              <div class="alerts-badges" id="alertsBadges" aria-label="Alert badges"></div>
+              <div class="muted" id="alertsDetailText">-</div>
+            </div>
+          </div>
+
+          <div class="right-actions">
+            <button class="btn btn-ghost" style="width:auto;" onclick="copyInsights()" aria-label="Copy insights">
+              Copy
+            </button>
+            <button class="btn btn-ghost" style="width:auto;" onclick="downloadJson()" aria-label="Download JSON report">
+              JSON
+            </button>
+            <button class="btn btn-ghost" style="width:auto;" onclick="exportReport()" aria-label="Export printable report">
+              Export
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <!-- BOTTOM TABLE -->
+      <section class="panel panel--table" id="snapshotsPanel" aria-label="Historical snapshots table">
+        <div class="panel-head">
+          <h2 class="panel-title">Historical Snapshots</h2>
+          <div class="panel-subtitle">Timestamp, price, and change</div>
+        </div>
+        <div class="table-scroll" id="snapshotsTableWrap">
+          <table class="fin-table">
+            <thead>
+              <tr>
+                <th>Timestamp</th>
+                <th class="num">Price</th>
+                <th class="num">Change</th>
+              </tr>
+            </thead>
+            <tbody id="snapshotsTbody">
+              <tr><td colspan="3" class="table-empty">No snapshots yet.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Loading overlay -->
+  <div id="loadingOverlay" class="loading-overlay" aria-hidden="true">
+    <div class="loading-card">
+      <div class="loading-row">
+        <span class="spinner" aria-hidden="true"></span>
+        <div>
+          <div class="loading-title">Running pipeline…</div>
+          <div class="loading-sub">Scraping, snapshotting, trend analysis, and LLM insights</div>
+        </div>
+      </div>
+      <div class="loading-bar" aria-hidden="true">
+        <span class="loading-bar-inner"></span>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/ui/app.js" defer></script>
+</body>
+</html>

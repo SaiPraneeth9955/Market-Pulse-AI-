@@ -1,0 +1,629 @@
+[
+  {
+    "snapshot_id": "36ddf35d-082d-41ba-b566-16940f41a58d",
+    "created_at": "2026-04-28T19:47:14.870748Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 0.0,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Poetry](https://books.toscrape.com/catalogue/category/books/poetry_23/index.html)",
+        "A Light in the Attic",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+    }
+  },
+  {
+    "snapshot_id": "d250fd56-7397-459b-92aa-fe7a47a3ead0",
+    "created_at": "2026-04-28T19:49:33.625000Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 0.0,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Poetry](https://books.toscrape.com/catalogue/category/books/poetry_23/index.html)",
+        "A Light in the Attic",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+    }
+  },
+  {
+    "snapshot_id": "8905049b-bf11-454e-8323-19d808dc458c",
+    "created_at": "2026-04-28T19:50:34.093683Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 0.0,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Historical Fiction](https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html)",
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+        "[![A Light in the Attic](https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg)](https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html)"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "a293aded-0326-4f7a-bc51-52c2710bc7b8",
+    "created_at": "2026-04-28T19:50:40.082475Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 0.0,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Historical Fiction](https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html)",
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+        "[![A Light in the Attic](https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg)](https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html)"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "e67eb926-3422-4eeb-b333-eac2580c5aae",
+    "created_at": "2026-04-28T19:50:43.771706Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 0.0,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Historical Fiction](https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html)",
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+        "[![A Light in the Attic](https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg)](https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html)"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "4f66f9e6-8d0d-4aa4-b553-b9279b871a75",
+    "created_at": "2026-04-28T19:59:56.318516Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Historical Fiction](https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html)",
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+        "[![A Light in the Attic](https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg)](https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html)"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "8b4f1b21-df31-4d29-84ee-9c1153a3f353",
+    "created_at": "2026-04-28T20:01:10.453718Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Historical Fiction](https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html)",
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+        "[![A Light in the Attic](https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg)](https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html)"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "6cf370ae-a1a2-4762-ac43-ec8ab763a987",
+    "created_at": "2026-04-28T20:10:10.209338Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "8a2c6f39-ef36-445e-b20d-336606a1801a",
+    "created_at": "2026-04-28T20:10:18.195967Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "08facaa1-3320-4da9-8bac-03a7b75001a5",
+    "created_at": "2026-04-28T20:11:15.477231Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "[Historical Fiction](https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html)",
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+        "[![A Light in the Attic](https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg)](https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html)"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "c161f1c5-3e40-4602-8dc4-2d262d15d470",
+    "created_at": "2026-04-28T20:16:26.459427Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "ba13635d-7699-4fdf-902f-17e508e0fd3a",
+    "created_at": "2026-04-29T04:56:44.036580Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "33abfaf6-8ce0-40b9-a566-6b490015db3c",
+    "created_at": "2026-04-29T05:14:40.145010Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "4b87149d-a20e-44e7-88be-08bb758ae9c0",
+    "created_at": "2026-04-29T05:17:20.618630Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "f9f0d46d-9d15-47b3-999a-b69de9e02374",
+    "created_at": "2026-04-29T05:25:58.097054Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "383cfd15-6df9-44e2-8b32-f60fe9300231",
+    "created_at": "2026-04-29T05:28:58.260342Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "70f9fc43-5d99-4677-a528-9d4b3a5ae6be",
+    "created_at": "2026-04-29T05:31:17.624685Z",
+    "state": {
+      "product_name": "- [Home](https://books.toscrape.com/index.html)",
+      "price": 53.74,
+      "features": [
+        "[Home](https://books.toscrape.com/index.html)",
+        "[Books](https://books.toscrape.com/catalogue/category/books_1/index.html)",
+        "Tipping the Velvet",
+        "* *"
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "84165f78-d65b-4b58-8415-38b3346ad625",
+    "created_at": "2026-04-29T05:33:32.464925Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "e7e4386c-4618-40dd-a08a-b344a16db6d5",
+    "created_at": "2026-04-29T05:33:52.128390Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "ab83e4a5-91c4-48e5-9334-799e707d22a1",
+    "created_at": "2026-04-29T05:36:23.910437Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "15bae880-eebc-48fe-bb35-98bf2ea668c0",
+    "created_at": "2026-04-29T05:36:41.415368Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "7a83ccdf-b2f6-4bc4-8f33-7bcc39784827",
+    "created_at": "2026-04-29T05:41:55.029449Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "9113d10f-de1d-40ef-a9d8-c9ca4504cf9d",
+    "created_at": "2026-04-29T05:42:42.644802Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 33.34,
+      "features": [
+        "The Dirty Little Secrets of Getting Your Dream Job",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+    }
+  },
+  {
+    "snapshot_id": "61e48e44-210c-4d3f-a93e-3ddef3dd6ab2",
+    "created_at": "2026-04-29T05:42:48.533814Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 33.34,
+      "features": [
+        "The Dirty Little Secrets of Getting Your Dream Job",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+    }
+  },
+  {
+    "snapshot_id": "84ade310-4ebb-4229-a060-269722953324",
+    "created_at": "2026-04-29T05:42:52.072655Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 33.34,
+      "features": [
+        "The Dirty Little Secrets of Getting Your Dream Job",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+    }
+  },
+  {
+    "snapshot_id": "620896a3-47e9-4792-8b7b-b84f6771a039",
+    "created_at": "2026-04-29T05:43:00.946272Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 33.34,
+      "features": [
+        "The Dirty Little Secrets of Getting Your Dream Job",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+    }
+  },
+  {
+    "snapshot_id": "9700b11a-9c46-4787-8d75-d1e3299112fa",
+    "created_at": "2026-04-29T05:43:04.293967Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 33.34,
+      "features": [
+        "The Dirty Little Secrets of Getting Your Dream Job",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+    }
+  },
+  {
+    "snapshot_id": "6428b0ad-cf27-43d5-ab54-a2ad7e0dd85a",
+    "created_at": "2026-04-29T05:45:06.293707Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "e734e34f-8b3c-4e03-90c2-88605cd498f4",
+    "created_at": "2026-04-29T05:45:19.211528Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "ce2ee88a-1023-45ac-b597-826e6d905fd8",
+    "created_at": "2026-04-29T05:45:21.211930Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "b74edcc9-a338-4469-9fdd-1108a56609a2",
+    "created_at": "2026-04-29T05:45:48.796599Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 47.82,
+      "features": [
+        "Sharp Objects",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+    }
+  },
+  {
+    "snapshot_id": "42c12d21-b785-4f34-9370-0fff5d20da53",
+    "created_at": "2026-04-29T05:45:53.964204Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 47.82,
+      "features": [
+        "Sharp Objects",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+    }
+  },
+  {
+    "snapshot_id": "01bb619b-6b0b-49c2-a90c-323893cede24",
+    "created_at": "2026-04-29T05:45:58.180942Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 47.82,
+      "features": [
+        "Sharp Objects",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+    }
+  },
+  {
+    "snapshot_id": "09805dfd-dad8-486d-a121-1dd53386cb15",
+    "created_at": "2026-04-29T07:40:50.005627Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "aac86d5a-cca3-4938-867c-28afda353d94",
+    "created_at": "2026-04-29T07:43:36.037907Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 47.82,
+      "features": [
+        "Sharp Objects",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+    }
+  },
+  {
+    "snapshot_id": "680190bc-b286-4411-afea-5df88ba3e97a",
+    "created_at": "2026-04-29T07:43:43.844006Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 47.82,
+      "features": [
+        "Sharp Objects",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+    }
+  },
+  {
+    "snapshot_id": "983246bd-6e9d-4480-a73f-cab64c4e8a37",
+    "created_at": "2026-04-29T07:43:51.962467Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "d71d3164-df50-411d-9852-64611f7875ce",
+    "created_at": "2026-04-29T08:24:10.277411Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "a7b71f23-9f86-4bb2-9f26-4029acd82921",
+    "created_at": "2026-04-29T08:27:08.240732Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  },
+  {
+    "snapshot_id": "b1b78b8e-4c7a-4a0d-8c79-2ca60cc62443",
+    "created_at": "2026-04-29T08:28:02.477693Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 47.82,
+      "features": [
+        "Sharp Objects",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+    }
+  },
+  {
+    "snapshot_id": "37df4439-ac9c-464a-85e8-244ee4e0dbcc",
+    "created_at": "2026-04-29T08:29:25.952103Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 47.82,
+      "features": [
+        "Sharp Objects",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+    }
+  },
+  {
+    "snapshot_id": "7a9639a4-c6f6-48e1-8ce2-46981dd9d26b",
+    "created_at": "2026-04-29T08:39:01.031402Z",
+    "state": {
+      "product_name": "- Home",
+      "price": 53.74,
+      "features": [
+        "Tipping the Velvet",
+        "* *",
+        "*Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning."
+      ],
+      "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    }
+  }
+]
